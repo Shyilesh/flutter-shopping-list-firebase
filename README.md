@@ -1,4 +1,4 @@
-# Flutter Shopping List App (Firebase)
+# Flutter Shopping List App 
 
 A Flutter application that allows users to manage a shopping list with data storage using Firebase Realtime Database.
 
